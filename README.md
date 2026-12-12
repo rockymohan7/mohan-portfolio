@@ -20,10 +20,6 @@ The contact form stores submissions in a local SQLite database (`messages.db`). 
 - Replace the Flask secret key, disable debug mode, and configure production hosting/security before deployment.
 - The contact form stores messages locally. Add email integration or a hosted database if you want to receive messages online.
 
-## Current profile details used
-Mohan M N · B.Sc. Computer Science · Bharathi College, K.M. Doddi · University of Mysore · 2024–2025 · 59.76%
-Malavalli, Mandya, Karnataka · +91 7899596269 · rockymoham.mn66@gmail.com
-
 ## Creative portfolio samples added
 The Selected Work section now includes:
 - ROCKY neon character-composite graphic (`static/media/rocky-edit.webp`)
